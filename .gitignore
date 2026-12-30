@@ -18,3 +18,5 @@ models/*.h5
 models/*.keras
 
 *.log
+!models/gesture_model.joblib
+!dataset/raw/gesture_data.csv
